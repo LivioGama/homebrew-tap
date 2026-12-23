@@ -4,17 +4,17 @@ class Pixel < Formula
   # Homebrew validates a URL for every simulated OS/arch at tap
   # time; the per-target URLs in the on_* blocks are the ones
   # actually used. This top-level URL satisfies the check.
-  url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.8/pixel-v0.12.8-aarch64-apple-darwin.tar.gz"
-  sha256 "c185447c7d173e194a3e84e4f4cb5b328bcb0bc3dd4ce04fddc6ea10a12957c3"
+  url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.9/pixel-v0.12.9-aarch64-apple-darwin.tar.gz"
+  sha256 "6c85e4b08576801419f4f2b9f6a993c5b79d9244e987c8b52a6545b588a3109d"
   license "MIT"
 
   # Linux only: the static musl binary laid out as a keg, poured without
   # the C compiler a build from source would require. macOS installs from
   # its archive below.
   bottle do
-    root_url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "4a128fcc258f50111234cccf8114e4b6503b9cabe82c8ed7691221a740034a2b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "5554dee4a30aaed607feca64f5130ea9b73c68a1cd191681fb8c280c838b54f6"
+    root_url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.9"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "c64e6a58bf668dc090b275de88eb695ff83f364560708516db09586e61c31de0"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "deee2ad42376388bbe1055e0cb729c9d2762c2d4d23027ea374b8310c1408ad5"
   end
 
   on_macos do
@@ -25,19 +25,19 @@ class Pixel < Formula
     end
 
     on_arm do
-      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.8/pixel-v0.12.8-aarch64-apple-darwin.tar.gz"
-      sha256 "c185447c7d173e194a3e84e4f4cb5b328bcb0bc3dd4ce04fddc6ea10a12957c3"
+      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.9/pixel-v0.12.9-aarch64-apple-darwin.tar.gz"
+      sha256 "6c85e4b08576801419f4f2b9f6a993c5b79d9244e987c8b52a6545b588a3109d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.8/pixel-v0.12.8-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2321303161011fcb1664be8302d62589f6b59bf0354b437e8eb5482c1a380117"
+      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.9/pixel-v0.12.9-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "45c4066a09621d704b26486cf1376c456b7d58277aafa604374d4c564618d5c4"
     end
     on_intel do
-      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.8/pixel-v0.12.8-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b1a486fac16a3cf64f7d39e31618cb7c4211bbd8c39904887045986c41c0f24e"
+      url "https://github.com/Pixel-CLI/pixel/releases/download/v0.12.9/pixel-v0.12.9-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "36241729a8536020c6872397b4cf3bdcaeedb784f428c2dd7cb44f1b198f8f70"
     end
   end
 
